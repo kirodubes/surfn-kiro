@@ -1,5 +1,23 @@
 # Changelog
 
+## 2026.12.11 — A Kiro icon for archlinux-logout
+
+### What Changed
+
+- archlinux-logout has its own icon: a white power ring with a "k" as the power line, on a disc going from Kiro
+  sky blue to emerald. Surfn Kiro had no icon for it, so the app's own red power button showed. The Calamares
+  install slideshow uses the same icon.
+
+### Technical Details
+
+- Built on Surfn's disc and shadow layers (taken from `timeshift.svg`), with the gradient stops changed to
+  `#34d399` / `#0ea5e9` and a white stroked glyph (3.2 wide) plus Surfn's 10 % offset shadow. Checked at 64 and
+  22 px next to Surfn Kiro siblings.
+
+### Files Modified
+
+- `usr/share/icons/Surfn-Kiro/apps/scalable/archlinux-logout.svg` (new)
+
 ## 2026.11.07 — The leave screen in white
 
 ### What Changed
