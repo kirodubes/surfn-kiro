@@ -7,16 +7,22 @@
 - archlinux-logout has its own icon: a white power ring with a "k" as the power line, on a disc going from Kiro
   sky blue to emerald. Surfn Kiro had no icon for it, so the app's own red power button showed. The Calamares
   install slideshow uses the same icon.
+- Alacritty-, Fish- and Fastfetch-tweak-tool have their own icons: a white `>_` prompt with each tool's mark
+  (sliders, a fish, info bars) on a flat disc, orange, blue and purple. The Calamares slideshow uses the same icons.
 
 ### Technical Details
 
 - Built on Surfn's disc and shadow layers (taken from `timeshift.svg`), with the gradient stops changed to
   `#34d399` / `#0ea5e9` and a white stroked glyph (3.2 wide) plus Surfn's 10 % offset shadow. Checked at 64 and
   22 px next to Surfn Kiro siblings.
+- Same disc and shadow layers as the logout icon, but a flat fill (`#f28c28`, `#2f8fdc`, `#8e5cd9`) and no
+  gradient: gradients are neo-candy's look (Erik). They show once the apps ask for these names (`Icon=`).
 
 ### Files Modified
 
 - `usr/share/icons/Surfn-Kiro/apps/scalable/archlinux-logout.svg` (new)
+- `usr/share/icons/Surfn-Kiro/apps/scalable/alacritty-tweak-tool.svg`, `fish-tweak-tool.svg`,
+  `fastfetch-tweak-tool.svg` (new)
 
 ## 2026.11.07 — The leave screen in white
 
