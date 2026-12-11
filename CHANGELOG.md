@@ -9,6 +9,8 @@
   install slideshow uses the same icon.
 - Alacritty-, Fish- and Fastfetch-tweak-tool have their own icons: a white `>_` prompt with each tool's mark
   (sliders, a fish, info bars) on a flat disc, orange, blue and purple. The Calamares slideshow uses the same icons.
+- The four KiroTux premium apps share one brand icon: a white cut gem on a flat disc, cyan (Hyprland), rose (Niri),
+  fire red (Wayfire) and teal (the X11 Kiro TWM Tweak Tool Premium). The KiroTux Premium slide in Calamares uses them.
 
 ### Technical Details
 
@@ -17,12 +19,16 @@
   22 px next to Surfn Kiro siblings.
 - Same disc and shadow layers as the logout icon, but a flat fill (`#f28c28`, `#2f8fdc`, `#8e5cd9`) and no
   gradient: gradients are neo-candy's look (Erik). They show once the apps ask for these names (`Icon=`).
+- Premium gems: same disc and shadow, flat `#1ea7d6`, `#d6407a`, `#e2553a`, `#16a38a`; gem outline 2.8 wide with
+  2.0 facet lines and an 18 % white body. The four apps now ask for their own names and ship the same file in hicolor.
 
 ### Files Modified
 
 - `usr/share/icons/Surfn-Kiro/apps/scalable/archlinux-logout.svg` (new)
 - `usr/share/icons/Surfn-Kiro/apps/scalable/alacritty-tweak-tool.svg`, `fish-tweak-tool.svg`,
   `fastfetch-tweak-tool.svg` (new)
+- `usr/share/icons/Surfn-Kiro/apps/scalable/kirotux-hyprland-premium.svg`, `kirotux-niri-premium.svg`,
+  `kirotux-wayfire-premium.svg`, `kiro-twm-tweak-tool-premium.svg` (new)
 
 ## 2026.11.07 — The leave screen in white
 
