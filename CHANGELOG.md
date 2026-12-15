@@ -1,5 +1,22 @@
 # Changelog
 
+## 2026.12.15 — Surfn Kiro icon for Plank Reloaded
+
+### What Changed
+
+- Plank Reloaded has its own icon: a white anchor on a flat deep blue disc, so it no longer looks the same as
+  Plank's light blue one.
+
+### Technical Details
+
+- `apps/scalable/plank-reloaded.svg` was a link to `plank.svg`; the link is removed and replaced by the same file
+  as plain Surfn's new icon (`plank.svg` and `net.launchpad.plank.svg` are unchanged).
+
+### Files Modified
+
+- `usr/share/icons/Surfn-Kiro/apps/scalable/plank-reloaded.svg`
+- `CHANGELOG.md`
+
 ## 2026.12.11 — A Kiro icon for archlinux-logout
 
 ### What Changed
